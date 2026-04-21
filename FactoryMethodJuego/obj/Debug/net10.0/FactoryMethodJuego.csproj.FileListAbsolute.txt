@@ -1,0 +1,15 @@
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\bin\Debug\net10.0\FactoryMethodJuego.exe
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\bin\Debug\net10.0\FactoryMethodJuego.deps.json
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\bin\Debug\net10.0\FactoryMethodJuego.runtimeconfig.json
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\bin\Debug\net10.0\FactoryMethodJuego.dll
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\bin\Debug\net10.0\FactoryMethodJuego.pdb
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.AssemblyInfoInputs.cache
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.AssemblyInfo.cs
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.csproj.CoreCompileInputs.cache
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.sourcelink.json
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.dll
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\refint\FactoryMethodJuego.dll
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.pdb
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\FactoryMethodJuego.genruntimeconfig.cache
+C:\Users\MINEDUCYT\source\repos\FactoryMethodJuego\FactoryMethodJuego\obj\Debug\net10.0\ref\FactoryMethodJuego.dll
